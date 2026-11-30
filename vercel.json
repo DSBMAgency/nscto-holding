@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "routes": [
+    {
+      "src": "/(robots\\.txt|favicon\\.svg|styles\\.css|assets/.+)",
+      "dest": "/$1",
+      "headers": { "Cache-Control": "public, max-age=3600" }
+    },
+    {
+      "src": "/favicon\\.ico",
+      "dest": "/favicon.svg",
+      "headers": { "Cache-Control": "public, max-age=3600" }
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html",
+      "status": 503,
+      "headers": {
+        "Retry-After": "86400",
+        "Cache-Control": "no-store"
+      }
+    }
+  ]
+}
