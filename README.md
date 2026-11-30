@@ -21,13 +21,11 @@ Search the project for `[` to find every token.
 
 | Token | File | What to put | Required? |
 |---|---|---|---|
-| `[EMAIL]` (2 places: `href="mailto:[EMAIL]"` and the visible text) | index.html | Public contact email | **Yes** |
+| ~~`[EMAIL]`~~ | index.html | Done: info@nscto.com | ✓ |
 | `[PHONE_INTERNATIONAL]`, `[PHONE_DISPLAY]` | index.html (commented out) | e.g. `+441234567890` / `01234 567 890`. Uncomment the block to show it | Optional |
-| `[SOCIAL_1_URL]`, `[SOCIAL_1_NAME]` | index.html | e.g. `https://www.linkedin.com/company/…` / `LinkedIn` | Optional. Delete the `<ul class="social">` if you have none |
-| `[SOCIAL_2_URL]`, `[SOCIAL_2_NAME]` | index.html | As above | Optional |
+| ~~Social links~~ | index.html | Done: Facebook. Add more `<li>` lines in the `social` list if needed | ✓ |
 | Brand colours | styles.css `:root` | Currently black `#111111` + red `#B30000`, sampled from the logo (the red is darkened slightly so text passes WCAG AA). Swap in exact brand hex codes if you have them | Optional |
 
-Don't deploy with `[EMAIL]` still in place: visitors would see a broken link.
 
 ---
 
